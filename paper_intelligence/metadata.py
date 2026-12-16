@@ -42,6 +42,7 @@ def write_metadata(
 
     # Build metadata
     metadata = {
+        **existing,
         "paper_intelligence_version": __version__,
         "processed_at": datetime.now(timezone.utc).isoformat(),
         "source_pdf": source_pdf or existing.get("source_pdf"),
